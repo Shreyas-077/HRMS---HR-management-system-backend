@@ -1,0 +1,72 @@
+# FastAPI HRMS Backend - Dependencies
+
+# Core Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+# Database
+motor==3.3.2  # Async MongoDB driver
+pymongo==4.6.0
+beanie==1.23.6  # ODM for MongoDB
+
+# Authentication & Security
+python-jose[cryptography]==3.3.0  # JWT
+passlib[bcrypt]==1.7.4  # Password hashing
+bcrypt==4.0.1  # Explicit bcrypt version for compatibility
+python-dotenv==1.0.0
+
+# File Upload & Storage
+aiofiles==23.2.1
+boto3==1.34.14  # AWS S3
+Pillow==10.1.0  # Image processing
+
+# Data Validation
+pydantic==2.5.2
+pydantic-settings==2.1.0
+email-validator==2.1.0
+
+# HTTP Client (for AI service integration)
+httpx==0.25.2
+aiohttp==3.9.1
+
+# Utilities
+python-dateutil==2.8.2
+pytz==2023.3
+
+# Development
+pytest==7.4.3
+pytest-asyncio==0.21.1
+pytest-cov==4.1.0  # Coverage reporting
+httpx==0.25.2  # Test client
+black==23.12.1
+flake8==6.1.0
+faker==20.1.0  # Test data generation
+
+# Monitoring & Logging
+loguru==0.7.2
+
+# CORS
+fastapi-cors==0.0.6
+
+# ==================== AI Resume Screening Dependencies ====================
+# PDF Processing
+pdfplumber==0.10.3
+PyPDF2==3.0.1
+
+# NLP and Text Processing
+spacy==3.7.2
+# Note: After installation, run: python -m spacy download en_core_web_sm
+
+# Data Processing for AI
+pandas==2.1.4
+numpy==1.26.2
+
+# Visualization (for analysis results)
+plotly==5.18.0
+
+# LLM Integration (Google Gemini)
+google-generativeai==0.8.5
+
+# Additional utilities
+python-dotenv==1.0.0  # Already included above but needed for AI service

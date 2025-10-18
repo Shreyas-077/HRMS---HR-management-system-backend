@@ -1,0 +1,5 @@
+/.vscode
+backend\.env
+backend\app
+ai-services\resume_analysis_feature\ai
+ai-services\resume_analysis_feature\.env

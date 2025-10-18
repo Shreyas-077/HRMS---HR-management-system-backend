@@ -1,0 +1,28 @@
+{
+  "include": [
+    "backend/app/**",
+    "ai-services/resume_analysis_feature/**"
+  ],
+  "exclude": [
+    "**/node_modules",
+    "**/__pycache__",
+    "**/.*"
+  ],
+  "extraPaths": [
+    "ai-services/resume_analysis_feature"
+  ],
+  "reportMissingImports": "none",
+  "reportMissingTypeStubs": false,
+  "pythonVersion": "3.11",
+  "pythonPlatform": "Windows",
+  "executionEnvironments": [
+    {
+      "root": "backend",
+      "pythonVersion": "3.11",
+      "pythonPlatform": "Windows",
+      "extraPaths": [
+        "../ai-services/resume_analysis_feature"
+      ]
+    }
+  ]
+}
